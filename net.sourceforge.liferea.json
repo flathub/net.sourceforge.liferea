@@ -86,13 +86,12 @@
                 {
                     "type": "git",
                     "url": "https://github.com/lwindolf/liferea.git",
-                    "tag": "v1.16.16",
-                    "commit": "f9e04548e0960c581ddc5740fb3531c1b0c028be"
+                    "tag": "v2.0.4",
+                    "commit": "79ea6ec2bf3a0be48de25fba686a2e51689116dd"
                 },
                 {
                     "type": "patch",
                     "paths": [
-                        "patches/appdata.patch",
                         "patches/trayicon.patch"
                     ]
                 },
