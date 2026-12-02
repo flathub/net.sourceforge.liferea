@@ -87,7 +87,7 @@
                     "type": "git",
                     "url": "https://github.com/lwindolf/liferea.git",
                     "tag": "v1.16.16",
-                    "commit": "068c12bbba396ed357078f9c3d69f495467f3827"
+                    "commit": "f9e04548e0960c581ddc5740fb3531c1b0c028be"
                 },
                 {
                     "type": "patch",
