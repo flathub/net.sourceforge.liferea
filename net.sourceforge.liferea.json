@@ -78,10 +78,9 @@
         "modules/python3-requests.json",
         {
             "name": "liferea",
-            "builddir": true,
             "buildsystem": "meson",
             "post-install": [
-                "install -Dm0755 liferea.sh ${FLATPAK_DEST}/bin/liferea.sh",
+                "install -Dm0755 ${FLATPAK_BUILDER_BUILDDIR}/liferea.sh ${FLATPAK_DEST}/bin/liferea.sh",
                 "desktop-file-edit --set-key=\"Exec\" --set-value=\"liferea.sh %U\" ${FLATPAK_DEST}/share/applications/${FLATPAK_ID}.desktop"
             ],
             "sources": [
