@@ -1,7 +1,7 @@
 {
     "app-id": "net.sourceforge.liferea",
     "runtime": "org.gnome.Platform",
-    "runtime-version": "50",
+    "runtime-version": "51",
     "sdk": "org.gnome.Sdk",
     "command": "liferea.sh",
     "cleanup": [
@@ -75,26 +75,20 @@
                 }
             ]
         },
-        "python3-requests.json",
+        "modules/python3-requests.json",
         {
             "name": "liferea",
+            "buildsystem": "meson",
             "post-install": [
-                "install -Dm0755 liferea.sh ${FLATPAK_DEST}/bin/liferea.sh",
+                "install -Dm0755 ${FLATPAK_BUILDER_BUILDDIR}/liferea.sh ${FLATPAK_DEST}/bin/liferea.sh",
                 "desktop-file-edit --set-key=\"Exec\" --set-value=\"liferea.sh %U\" ${FLATPAK_DEST}/share/applications/${FLATPAK_ID}.desktop"
             ],
             "sources": [
                 {
                     "type": "git",
-                    "url": "https://github.com/lwindolf/liferea.git",
-                    "tag": "v1.16.16",
-                    "commit": "f9e04548e0960c581ddc5740fb3531c1b0c028be"
-                },
-                {
-                    "type": "patch",
-                    "paths": [
-                        "patches/appdata.patch",
-                        "patches/trayicon.patch"
-                    ]
+                    "url": "https://codeberg.org/lwindolf/liferea.git",
+                    "tag": "v2.0.4.flatpak",
+                    "commit": "e338f0c95f37cc418408eced5182d6f4a07ff237"
                 },
                 {
                     "type": "file",
