@@ -75,7 +75,7 @@
                 }
             ]
         },
-        "python3-requests.json",
+        "modules/python3-requests.json",
         {
             "name": "liferea",
             "builddir": true,
