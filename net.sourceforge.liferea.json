@@ -88,7 +88,7 @@
                     "type": "git",
                     "url": "https://codeberg.org/lwindolf/liferea.git",
                     "tag": "v2.0.4.flatpak",
-                    "commit": "5f50e4e14f9cdd9d1d0cc691a32bc24427553070"
+                    "commit": "e338f0c95f37cc418408eced5182d6f4a07ff237"
                 },
                 {
                     "type": "file",
