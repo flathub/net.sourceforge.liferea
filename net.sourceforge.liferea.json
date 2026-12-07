@@ -92,7 +92,6 @@
                 {
                     "type": "patch",
                     "paths": [
-                        "patches/appdata.patch",
                         "patches/trayicon.patch"
                     ]
                 },
