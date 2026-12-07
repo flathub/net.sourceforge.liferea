@@ -85,14 +85,13 @@
             "sources": [
                 {
                     "type": "git",
-                    "url": "https://github.com/lwindolf/liferea.git",
-                    "tag": "v1.16.16",
-                    "commit": "f9e04548e0960c581ddc5740fb3531c1b0c028be"
+                    "url": "https://codeberg.org/lwindolf/liferea.git",
+                    "tag": "v1.16.17",
+                    "commit": "810c66c5837092f52b032ce67e236c90570195ea"
                 },
                 {
                     "type": "patch",
                     "paths": [
-                        "patches/appdata.patch",
                         "patches/trayicon.patch"
                     ]
                 },
