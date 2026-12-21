@@ -1,7 +1,7 @@
 {
     "app-id": "net.sourceforge.liferea",
     "runtime": "org.gnome.Platform",
-    "runtime-version": "50",
+    "runtime-version": "51",
     "sdk": "org.gnome.Sdk",
     "command": "liferea.sh",
     "cleanup": [
@@ -34,20 +34,6 @@
         "--talk-name=org.kde.StatusNotifierWatcher"
     ],
     "modules": [
-        {
-            "name": "pygobject",
-            "buildsystem": "meson",
-            "config-opts": [
-                "-Dtests=false"
-            ],
-            "sources": [
-                {
-                    "type": "archive",
-                    "url": "https://download.gnome.org/sources/pygobject/3.50/pygobject-3.50.0.tar.xz",
-                    "sha256": "8d836e75b5a881d457ee1622cae4a32bcdba28a0ba562193adb3bbb472472212"
-                }
-            ]
-        },
         "shared-modules/intltool/intltool-0.51.json",
         "shared-modules/libayatana-appindicator/libayatana-appindicator-gtk3.json",
         {
@@ -75,25 +61,20 @@
                 }
             ]
         },
-        "python3-requests.json",
+        "modules/python3-requests.json",
         {
             "name": "liferea",
+            "buildsystem": "meson",
             "post-install": [
-                "install -Dm0755 liferea.sh ${FLATPAK_DEST}/bin/liferea.sh",
+                "install -Dm0755 ${FLATPAK_BUILDER_BUILDDIR}/liferea.sh ${FLATPAK_DEST}/bin/liferea.sh",
                 "desktop-file-edit --set-key=\"Exec\" --set-value=\"liferea.sh %U\" ${FLATPAK_DEST}/share/applications/${FLATPAK_ID}.desktop"
             ],
             "sources": [
                 {
                     "type": "git",
                     "url": "https://codeberg.org/lwindolf/liferea.git",
-                    "tag": "v1.16.17",
-                    "commit": "810c66c5837092f52b032ce67e236c90570195ea"
-                },
-                {
-                    "type": "patch",
-                    "paths": [
-                        "patches/trayicon.patch"
-                    ]
+                    "tag": "v2.0.4.flatpak",
+                    "commit": "e338f0c95f37cc418408eced5182d6f4a07ff237"
                 },
                 {
                     "type": "file",
