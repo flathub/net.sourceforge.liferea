@@ -73,8 +73,8 @@
                 {
                     "type": "git",
                     "url": "https://codeberg.org/lwindolf/liferea.git",
-                    "tag": "v2.0.5",
-		    "commit": "a21af85db272481b0d5101d99b781b27f1fc649a"
+                    "tag": "v2.0.6",
+                    "commit": "b52a2615b5478d7ff61696f5e1c38dd17df36acd"
                 },
                 {
                     "type": "file",
